@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\src\capture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\src\brain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\src\daemon.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{6E7D6DD9-8CEF-35B8-B6C0-BA941B063E87}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

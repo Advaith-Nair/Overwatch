@@ -1,0 +1,10 @@
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\CMAKEFILES\57012B820A164BEC47592CA59B0BADAD\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch" "-BC:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/Overwatch.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

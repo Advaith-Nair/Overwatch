@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\85c61d111c8054d58ad7f4f52be0446b\raylib-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\85c61d111c8054d58ad7f4f52be0446b\raylib-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\85c61d111c8054d58ad7f4f52be0446b\raylib-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\85c61d111c8054d58ad7f4f52be0446b\raylib-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\85c61d111c8054d58ad7f4f52be0446b\raylib-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\85c61d111c8054d58ad7f4f52be0446b\raylib-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\85c61d111c8054d58ad7f4f52be0446b\raylib-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\85c61d111c8054d58ad7f4f52be0446b\raylib-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\a7484162a81a9f5335404c2466917f5c\raylib-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\c65e0f125b46bfda3103588ff6d64c55\raylib-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-subbuild\CMakeFiles\raylib-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{ABDF159B-BD6A-3726-895B-9D2BDC84A0EB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

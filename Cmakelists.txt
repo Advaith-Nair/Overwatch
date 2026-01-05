@@ -1,0 +1,72 @@
+cmake_minimum_required(VERSION 3.14)
+project(Overwatch VERSION 1.0.0 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} /std:c++20 /EHsc /bigobj") 
+
+include(FetchContent)
+
+# --- 1. RAYLIB (Graphics) ---
+FetchContent_Declare(
+    raylib
+    GIT_REPOSITORY https://github.com/raysan5/raylib.git
+    GIT_TAG master
+)
+FetchContent_MakeAvailable(raylib)
+
+# --- 2. JSON (Manual Link Mode) ---
+# We download it, but we DO NOT run its CMakeLists.txt to avoid the version error.
+FetchContent_Declare(
+    json
+    GIT_REPOSITORY https://github.com/nlohmann/json.git
+    GIT_TAG v3.11.3
+)
+FetchContent_GetProperties(json)
+if(NOT json_POPULATED)
+    FetchContent_Populate(json)
+    # Manually create the library target
+    add_library(nlohmann_json INTERFACE)
+    target_include_directories(nlohmann_json INTERFACE ${json_SOURCE_DIR}/include)
+endif()
+
+# --- 3. HTTP Client (Manual Link Mode) ---
+# Updated to a newer version (v0.18.3) for better stability
+FetchContent_Declare(
+    httplib
+    GIT_REPOSITORY https://github.com/yhirose/cpp-httplib.git
+    GIT_TAG v0.18.3
+)
+FetchContent_GetProperties(httplib)
+if(NOT httplib_POPULATED)
+    FetchContent_Populate(httplib)
+    # Manually create the library target
+    add_library(httplib INTERFACE)
+    target_include_directories(httplib INTERFACE ${httplib_SOURCE_DIR})
+endif()
+
+# --- BUILD ---
+# Add src/brain.cpp to the list
+add_executable(Overwatch src/main.cpp src/capture.cpp src/brain.cpp src/daemon.cpp)
+
+# --- LINKING ---
+# We link the native Windows network libraries required by httplib
+target_link_libraries(Overwatch 
+    PRIVATE 
+    raylib 
+    gdi32 
+    user32 
+    windowsapp 
+    nlohmann_json 
+    httplib
+    ws2_32 
+    crypt32
+)
+
+# Tells Windows: "No Console Window" (/SUBSYSTEM:WINDOWS)
+set_target_properties(Overwatch PROPERTIES WIN32_EXECUTABLE ON)
+
+# Tells Linker: "Start at main() anyway" (Overriding the WinMain requirement)
+if(MSVC)
+    target_link_options(Overwatch PRIVATE "/ENTRY:mainCRTStartup")
+endif()

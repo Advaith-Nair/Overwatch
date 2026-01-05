@@ -1,0 +1,150 @@
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\DAA9FBA31CD6BBEE85648714AB40462F\HTTPLIB-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/tmp/httplib-populate-mkdirs.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/src/httplib-populate-stamp/Debug/httplib-populate-mkdir"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\DAA9FBA31CD6BBEE85648714AB40462F\HTTPLIB-POPULATE-DOWNLOAD.RULE
+setlocal
+cd "C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/tmp/httplib-populate-gitclone.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/src/httplib-populate-stamp/Debug/httplib-populate-download"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\DAA9FBA31CD6BBEE85648714AB40462F\HTTPLIB-POPULATE-UPDATE.RULE
+setlocal
+cd "C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\httplib-src"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/tmp/httplib-populate-gitupdate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\DAA9FBA31CD6BBEE85648714AB40462F\HTTPLIB-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/src/httplib-populate-stamp/Debug/httplib-populate-patch"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\DAA9FBA31CD6BBEE85648714AB40462F\HTTPLIB-POPULATE-CONFIGURE.RULE
+setlocal
+cd "C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\httplib-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/src/httplib-populate-stamp/Debug/httplib-populate-configure"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\DAA9FBA31CD6BBEE85648714AB40462F\HTTPLIB-POPULATE-BUILD.RULE
+setlocal
+cd "C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\httplib-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/src/httplib-populate-stamp/Debug/httplib-populate-build"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\DAA9FBA31CD6BBEE85648714AB40462F\HTTPLIB-POPULATE-INSTALL.RULE
+setlocal
+cd "C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\httplib-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/src/httplib-populate-stamp/Debug/httplib-populate-install"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\DAA9FBA31CD6BBEE85648714AB40462F\HTTPLIB-POPULATE-TEST.RULE
+setlocal
+cd "C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\httplib-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/src/httplib-populate-stamp/Debug/httplib-populate-test"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\A500A26AA45ED82101559F20170DB68F\HTTPLIB-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/Debug/httplib-populate-complete"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/httplib-populate-prefix/src/httplib-populate-stamp/Debug/httplib-populate-done"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKEFILES\D57F5913342DDECCBD756E872B818DE9\HTTPLIB-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADVAITH NAIR\DESKTOP\ADVAITH\PROJECTS\OVERWATCH\BUILD\_DEPS\HTTPLIB-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild" "-BC:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild" --check-stamp-file "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

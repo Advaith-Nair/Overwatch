@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\CMakeFiles\794967879b43223a80cf641a2d15fdee\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-src\src\external\glfw\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-src\src\external\glfw\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-src\src\external\glfw\CMake\GenerateMappings.cmake" />
+    <None Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9F17EA3D-3BD8-338D-8301-F13881B302AC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{CF79607F-778F-36E5-A777-30702045F604}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

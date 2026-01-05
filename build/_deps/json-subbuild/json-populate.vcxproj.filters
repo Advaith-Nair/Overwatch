@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\6f6682f95224b1f9d9d8cb4102f48a00\json-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\6f6682f95224b1f9d9d8cb4102f48a00\json-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\6f6682f95224b1f9d9d8cb4102f48a00\json-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\6f6682f95224b1f9d9d8cb4102f48a00\json-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\6f6682f95224b1f9d9d8cb4102f48a00\json-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\6f6682f95224b1f9d9d8cb4102f48a00\json-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\6f6682f95224b1f9d9d8cb4102f48a00\json-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\6f6682f95224b1f9d9d8cb4102f48a00\json-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\3cc1c006c013d978ee0e45b08b359dd7\json-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\f5900a1a3d3e7e690c28e4749d8038d0\json-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Advaith Nair\Desktop\Advaith\Projects\Overwatch\build\_deps\json-subbuild\CMakeFiles\json-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{653BE21D-C382-3D1E-8F03-05F54D9B734D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/httplib-populate"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/d57f5913342ddeccbd756e872b818de9/httplib-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/a500a26aa45ed82101559f20170db68f/httplib-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/daa9fba31cd6bbee85648714ab40462f/httplib-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/daa9fba31cd6bbee85648714ab40462f/httplib-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/daa9fba31cd6bbee85648714ab40462f/httplib-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/daa9fba31cd6bbee85648714ab40462f/httplib-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/daa9fba31cd6bbee85648714ab40462f/httplib-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/daa9fba31cd6bbee85648714ab40462f/httplib-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/daa9fba31cd6bbee85648714ab40462f/httplib-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/httplib-subbuild/CMakeFiles/daa9fba31cd6bbee85648714ab40462f/httplib-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"httplib-populate"
+		],
+		"name" : "httplib-populate"
+	}
+}

@@ -1,0 +1,20 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.2/Modules/CPack.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CPackComponent.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/FindOpenGL.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/GNUInstallDirs.cmake
+C:/Program Files/CMake/share/cmake-4.2/Templates/CPackConfig.cmake.in
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/CompileDefinitions.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/GlfwImport.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/InstallConfigurations.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/JoinPaths.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/LibraryConfigurations.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/LibraryPathToLinkerFlags.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/PackConfigurations.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/PopulateConfigVariablesLocally.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/raylib-config-version.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/cmake/raylib-config.cmake
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/raylib.pc.in
+C:/Users/Advaith Nair/Desktop/Advaith/Projects/Overwatch/build/_deps/raylib-src/src/CMakeLists.txt

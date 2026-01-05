@@ -1,0 +1,14 @@
+--- NEW REQUEST ---
+Scanned: return 
+Cleaned Query: return 
+Running Command...
+JSON Received: {"batchcomplete":"","query":{"normalized":[{"from"...
+Extract found. Length: 22
+--- NEW REQUEST ---
+Scanned: C• C C• C C• C• C brain.cpp brain.h capture.cpp capture.h daemon.cpp daemon.h main.cpp ocr.h 
+--- NEW REQUEST ---
+Scanned: brain.cpp brain.h capture.cpp capture.h daemon.cpp daemon.h main.cpp 
+Cleaned Query: braincpp brainh capturecpp captureh
+Running Command...
+JSON Received: {"batchcomplete":"","query":{"normalized":[{"from"...
+Wiki says: Missing
